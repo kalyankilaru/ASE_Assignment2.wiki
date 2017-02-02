@@ -3,6 +3,7 @@ Welcome to the ASE_Assignment2 wiki!
 Advanced Software Engineering- Lab Assignment-2
 
 Wireframes using Creatly:
+Here are the blueprints of the web application.
 
 Login page:
 
@@ -15,3 +16,6 @@ Register Page:
 Home Page:
 
 ![Home Page](https://github.com/kalyankilaru/ASE_Assignment2/blob/master/Documentation/Home%20Page.jpg)
+
+Web Application:
+
